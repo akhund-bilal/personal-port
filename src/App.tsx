@@ -9,6 +9,8 @@ import { HelmetProvider } from 'react-helmet-async';
 import Home from './pages/Home';
 import Experience from './pages/Experience';
 import Projects from './pages/Projects';
+import Insights from './pages/Insights';
+import FAQ from './pages/FAQ';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import { useEffect } from 'react';
@@ -34,6 +36,8 @@ function AnimatedRoutes() {
           <Route path="/" element={<Home />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/insights" element={<Insights />} />
+          <Route path="/faq" element={<FAQ />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

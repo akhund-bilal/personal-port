@@ -10,6 +10,8 @@ const navItems = [
   { name: 'Home', path: '/' },
   { name: 'Experience', path: '/experience' },
   { name: 'Projects', path: '/projects' },
+  { name: 'Insights', path: '/insights' },
+  { name: 'FAQ', path: '/faq' },
   { name: 'About', path: '/about' },
   { name: 'Contact', path: '/contact' },
 ];

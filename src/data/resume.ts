@@ -187,3 +187,66 @@ export const certifications = [
   { name: "ISO 27001 Lead Implementer", status: "In Progress" },
   { name: "PMP", status: "In Progress" }
 ];
+
+export const blogs = [
+  {
+    id: "high-availability-sme",
+    title: "How to Design a High Availability System for Small Businesses",
+    intent: "Informational + commercial",
+    summary: "High availability is no longer limited to enterprises. With the right architecture—virtualization, shared storage, and replication—SMEs can achieve enterprise-level uptime.",
+    date: "April 2026",
+  },
+  {
+    id: "backup-system-failing",
+    title: "Why Your Backup System Is Failing (And How to Fix It)",
+    intent: "Problem-solving",
+    summary: "Common pitfalls include misconfigured storage, lack of testing, and no DR planning. Learn how to secure your data effectively.",
+    date: "March 2026",
+  },
+  {
+    id: "ai-calling-systems",
+    title: "AI Calling Systems for Service Businesses: A Practical Guide",
+    intent: "AEO + transactional",
+    summary: "Discover how voice AI integrated with your database and scheduling systems can automate customer interactions.",
+    date: "February 2026",
+  },
+  {
+    id: "hyper-v-vs-vmware-2026",
+    title: "Hyper-V vs VMware: Which One Should You Choose in 2026?",
+    intent: "AEO optimized",
+    summary: "A comprehensive comparison of Hyper-V and VMware to help you decide the best virtualization platform for your infrastructure needs.",
+    date: "January 2026",
+  }
+];
+
+export const faqs = [
+  {
+    category: "General",
+    questions: [
+      { q: "What services do you provide?", a: "I specialize in infrastructure design, automation, AI integration, and system optimization for businesses." },
+      { q: "Do you work with small businesses?", a: "Yes. I focus heavily on SMEs and design cost-effective, scalable solutions." }
+    ]
+  },
+  {
+    category: "Technical",
+    questions: [
+      { q: "What is High Availability (HA)?", a: "High Availability ensures systems remain operational with minimal downtime using redundancy and failover mechanisms." },
+      { q: "What is Disaster Recovery (DR)?", a: "Disaster Recovery is a strategy to restore systems and data after failure or disaster." },
+      { q: "Which virtualization platform is better?", a: "It depends on your needs. Hyper-V is cost-effective, while VMware offers advanced enterprise features." }
+    ]
+  },
+  {
+    category: "AI & Automation",
+    questions: [
+      { q: "How does an AI calling system work?", a: "It automates customer interactions using voice AI integrated with your database and scheduling systems." },
+      { q: "Can AI replace human customer support?", a: "AI can handle repetitive tasks, while humans handle complex interactions—best used together." }
+    ]
+  },
+  {
+    category: "Business",
+    questions: [
+      { q: "How can automation improve my business?", a: "Automation reduces manual work, improves consistency, and increases scalability." },
+      { q: "Do you provide consultation?", a: "Yes, I offer consultation to assess and improve your current systems." }
+    ]
+  }
+];

@@ -151,9 +151,9 @@ export default function Home() {
 
         {/* FAQ Section */}
         <section className="py-20 border-t border-border">
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
-            <div className="space-y-6">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-3xl font-bold mb-8">Frequently Asked Questions</h2>
+            <div className="space-y-6 text-left mb-10">
               <div className="p-6 bg-muted/30 rounded-xl border border-border">
                 <h3 className="text-lg font-semibold mb-2">What is your primary area of expertise?</h3>
                 <p className="text-muted-foreground">My core expertise lies in IT infrastructure modernization, Disaster Recovery (DR), Business Continuity Planning (BCP), and enterprise cloud integration (VMware, Office 365, MS Exchange).</p>
@@ -167,6 +167,12 @@ export default function Home() {
                 <p className="text-muted-foreground">I am currently available for strategic IT leadership roles, consulting engagements, and infrastructure modernization projects. Please reach out via the Contact page.</p>
               </div>
             </div>
+            <Link
+              to="/faq"
+              className="inline-flex items-center justify-center px-6 py-3 text-sm font-medium text-primary bg-transparent border border-border rounded-md hover:bg-muted transition-colors"
+            >
+              View All FAQs <ArrowRight size={16} className="ml-2" />
+            </Link>
           </div>
         </section>
       </div>
