@@ -1,8 +1,66 @@
+```
+# Dependencies
 node_modules/
-build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+.env
+.env.local
+.env.*
+.envrc
+
+# Build artifacts
 dist/
-coverage/
-.DS_Store
+build/
+*.egg-info/
+.eggs/
+target/
+
+# Logs
 *.log
-.env*
-!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Docker
+.dockerenv
+
+# Frontend
+.next/
+.nuxt/
+.vuepress/dist/
+public/dist/
+
+# Python specific
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.pytest_cache/
+.mypy_cache/
+
+# Security
+*.key
+*.pem
+*.crt
+*.cert
+```

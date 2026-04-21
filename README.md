@@ -1,20 +1,74 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# RestoFlow - Multi-Tenant Restaurant SaaS Platform
 
-# Run and deploy your AI Studio app
+A production-ready, multi-tenant SaaS platform for restaurants and service businesses.
 
-This contains everything you need to run your app locally.
+## 🏗️ Architecture
 
-View your app in AI Studio: https://ai.studio/apps/66118e13-674b-4365-a495-c36c42ad2b6f
+```
+┌─────────────────────────────────────────────────────────────┐
+│                     API Gateway (Traefik)                    │
+└─────────────────────────────────────────────────────────────┘
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+        ▼                     ▼                     ▼
+┌──────────────┐    ┌──────────────┐    ┌──────────────┐
+│  Web App     │    │  Mobile Apps │    │  KDS/Tablet  │
+│  (Next.js)   │    │  (Flutter)   │    │  (React PWA) │
+└──────────────┘    └──────────────┘    └──────────────┘
+        │                     │                     │
+        └─────────────────────┼─────────────────────┘
+                              │
+                              ▼
+                    ┌─────────────────┐
+                    │  FastAPI Core   │
+                    │  (Monolithic)   │
+                    └─────────────────┘
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+        ▼                     ▼                     ▼
+┌──────────────┐    ┌──────────────┐    ┌──────────────┐
+│  PostgreSQL  │    │    Redis     │    │   Firebase   │
+│  (Database)  │    │  (Cache/Que) │    │  (Push Notif)│
+└──────────────┘    └──────────────┘    └──────────────┘
+```
 
-## Run Locally
+## 📁 Project Structure
 
-**Prerequisites:**  Node.js
+```
+/workspace
+├── backend/                 # FastAPI Backend
+├── frontend/               # Next.js Admin Dashboard
+├── kds/                    # Kitchen Display System
+├── mobile/                 # Flutter Apps
+├── docker-compose.yml
+└── docs/                   # API Documentation
+```
 
+## 🚀 Quick Start
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+# Start all services
+docker-compose up -d
+
+# Access services
+# - Admin Dashboard: http://localhost:3000
+# - API Docs: http://localhost:8000/docs
+# - KDS: http://localhost:3001
+```
+
+## 🔐 Default Credentials
+
+- **Admin**: admin@restoflow.com / admin123
+- **Tenant Admin**: tenant@demo.com / tenant123
+
+## 🛠️ Tech Stack
+
+- **Backend**: Python 3.11, FastAPI, SQLAlchemy, Pydantic
+- **Database**: PostgreSQL 15
+- **Cache**: Redis 7
+- **Frontend**: Next.js 14, React, TailwindCSS
+- **Mobile**: Flutter 3.x
+- **Real-time**: WebSocket, Firebase Cloud Messaging
+- **Deployment**: Docker, Docker Compose
