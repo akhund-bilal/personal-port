@@ -1,0 +1,16 @@
+{
+  "27843f4a237f7a0c": {
+    "error_signature": "27843f4a237f7a0c",
+    "error_message": "Order total cannot be negative",
+    "fix_applied": "@@ -10,7 +10,9 @@\n- total = calculate_total()\n+ total = calculate_total()\n+ if total < 0:\n+     raise ValueError()",
+    "fix_description": "Added validation to prevent negative totals",
+    "success": true,
+    "times_used": 1,
+    "last_used": "2026-04-21T12:57:11.249154",
+    "created_at": "2026-04-21T12:57:11.249154",
+    "risk_level": "low",
+    "affected_modules": [
+      "order_service"
+    ]
+  }
+}
